@@ -1,0 +1,16 @@
+# Supabase Migrations
+#
+# This directory is where you'll place your database migration files.
+# SaaS Kit does not include pre-built migrations — your database schema
+# depends on what you're building.
+#
+# To create your first migration:
+#   1. Install the Supabase CLI: https://supabase.com/docs/guides/cli
+#   2. Run: supabase migration new init
+#   3. Edit the generated SQL file
+#   4. Run: supabase db push
+#
+# Common tables you might add:
+#   - profiles (extends the auth.users table)
+#   - subscriptions (tracks Stripe subscriptions)
+#   - your_app_data (whatever your SaaS needs)
